@@ -48,8 +48,17 @@
 **Research**  
 Gemini API（Generative UI）/ 実験群・統制群設計 / 行動ログ・CSV仕様
 
+**Cloud & IaC**  
+`Microsoft Azure` `Terraform` `Secretless OIDC` / AzureのID・ガバナンス、ストレージ、コンピューティング、仮想ネットワーク、監視
+
 **Infra & DX**  
 `Docker` `FastAPI` `pnpm` `GitHub Actions` `Jest` `ESLint` `Prettier` / Figma・Illustrator
+
+---
+
+## Certifications
+
+- [Microsoft Certified: Azure Administrator Associate](https://learn.microsoft.com/ja-jp/credentials/certifications/azure-administrator/)（AZ-104）
 
 ---
 
@@ -64,6 +73,7 @@ Gemini API（Generative UI）/ 実験群・統制群設計 / 行動ログ・CSV�
 
 ## Recent focus
 
+- 業務でのTerraformによるIaCと、シークレットレスOIDC認証
 - ポートフォリオの夜空・DNAを WebGPU 描画へ移行（WebGL フォールバック維持）
 - microCMS 化と作品詳細への Mermaid 構成図埋め込み
 - 学習データのスキーマ検証と、表記ゆれに強い採点ロジック
