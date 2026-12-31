@@ -11,6 +11,14 @@
 
 🌐 [Portfolio](https://folio.paon.dev)　𝕏 [@iamkatsuji](https://twitter.com/iamkatsuji)
 
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/top-langs-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/top-langs-light.svg">
+    <img alt="公開リポジトリの言語比率" src="./assets/top-langs-light.svg" width="300" height="190">
+  </picture>
+</p>
+
 ---
 
 ## Philosophy
@@ -48,8 +56,17 @@
 **Research**  
 Gemini API（Generative UI）/ 実験群・統制群設計 / 行動ログ・CSV仕様
 
+**Cloud & IaC**  
+`Microsoft Azure` `Terraform` `Secretless OIDC` / AzureのID・ガバナンス、ストレージ、コンピューティング、仮想ネットワーク、監視
+
 **Infra & DX**  
 `Docker` `FastAPI` `pnpm` `GitHub Actions` `Jest` `ESLint` `Prettier` / Figma・Illustrator
+
+---
+
+## Certifications
+
+- [Microsoft Certified: Azure Administrator Associate](https://learn.microsoft.com/ja-jp/credentials/certifications/azure-administrator/)（AZ-104）
 
 ---
 
@@ -64,6 +81,7 @@ Gemini API（Generative UI）/ 実験群・統制群設計 / 行動ログ・CSV�
 
 ## Recent focus
 
+- 業務でのTerraformによるIaCと、シークレットレスOIDC認証
 - ポートフォリオの夜空・DNAを WebGPU 描画へ移行（WebGL フォールバック維持）
 - microCMS 化と作品詳細への Mermaid 構成図埋め込み
 - 学習データのスキーマ検証と、表記ゆれに強い採点ロジック
