@@ -1,0 +1,53 @@
+name: Update language graph
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-language-graph
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Generate light language card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&theme=default&hide_border=true&disable_animations=true&custom_title=Languages
+          path: assets/top-langs-light.svg
+          token: ${{ github.token }}
+          core_version: 2.3.1
+          fail_on_error: true
+
+      - name: Generate dark language card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&theme=dark&hide_border=true&disable_animations=true&custom_title=Languages
+          path: assets/top-langs-dark.svg
+          token: ${{ github.token }}
+          core_version: 2.3.1
+          fail_on_error: true
+
+      - name: Commit graph if it changed
+        run: |
+          git add assets/top-langs-light.svg assets/top-langs-dark.svg
+          if git diff --cached --quiet; then
+            echo "No language graph changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update language graph"
+          git push

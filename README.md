@@ -11,6 +11,14 @@
 
 🌐 [Portfolio](https://folio.paon.dev)　𝕏 [@iamkatsuji](https://twitter.com/iamkatsuji)
 
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/top-langs-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/top-langs-light.svg">
+    <img alt="公開リポジトリの言語比率" src="./assets/top-langs-light.svg" width="300" height="190">
+  </picture>
+</p>
+
 ---
 
 ## Philosophy
